@@ -1,0 +1,16 @@
+lwipos\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/tasks.c
+lwipos\tasks.o: D:\keil\ARM\ARMCC\Bin\..\include\stdlib.h
+lwipos\tasks.o: D:\keil\ARM\ARMCC\Bin\..\include\string.h
+lwipos\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+lwipos\tasks.o: D:\keil\ARM\ARMCC\Bin\..\include\stddef.h
+lwipos\tasks.o: D:\keil\ARM\ARMCC\Bin\..\include\stdint.h
+lwipos\tasks.o: ../Inc/FreeRTOSConfig.h
+lwipos\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+lwipos\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+lwipos\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+lwipos\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM7/r0p1/portmacro.h
+lwipos\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+lwipos\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+lwipos\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
+lwipos\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/timers.h
+lwipos\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/stack_macros.h
